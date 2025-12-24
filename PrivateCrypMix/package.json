@@ -1,0 +1,31 @@
+{
+  "name": "private-cryp-mix",
+  "version": "1.0.0",
+  "description": "Cross-chain privacy-preserving crypto mixer with yield generation",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "relayer"
+  ],
+  "scripts": {
+    "frontend:dev": "npm run dev --workspace=frontend",
+    "frontend:build": "npm run build --workspace=frontend",
+    "relayer:dev": "npm run dev --workspace=relayer",
+    "relayer:build": "npm run build --workspace=relayer",
+    "contracts:compile": "cd contracts && forge build",
+    "contracts:test": "cd contracts && forge test",
+    "contracts:deploy": "cd contracts && forge script script/Deploy.s.sol --broadcast"
+  },
+  "keywords": [
+    "crypto",
+    "mixer",
+    "privacy",
+    "defi",
+    "polygon",
+    "aave",
+    "connext",
+    "zksnark"
+  ],
+  "author": "",
+  "license": "MIT"
+}
